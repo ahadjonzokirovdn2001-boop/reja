@@ -1,0 +1,16 @@
+// 1- qadam
+//   proektni boshlash uchun  " npm init " ni bosamiz terminaldan. va toldiramiz
+//2- qadam 
+// //  "scripts": {
+//     "start": "node ''birorta faylimiz nomi asosiy fayl bo'ladi'' "  ni yozamiz,
+//     "test": "echo \"Error: no test specified\" && exit 1"
+//   }, shuni yozamiz
+
+3 qadam -
+ terminalga otib  "expresni ustanofka qilamkz"  yani npm i express deb yozamiz
+4- qadam ejs ni ustanofka qilamiz  yani i ejs
+
+
+
+
+// 13:45
