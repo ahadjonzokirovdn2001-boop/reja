@@ -14,3 +14,21 @@
 
 
 // 13:45
+5- qadam npm i nodemon qilamiz  bu hadeb terminalga npm start ni yoziwni oldini oladi. avto ishga tushuradi.
+
+6- qadam bu hamma narsani yzoib bolganimizdan song yozamiz 'git init' qilamiz 
+
+qizil narsalar qoshilmagan deyapti ' git add ' deymiz   
+ har doim endi tekshirish kerak git stus ni
+
+
+ 7- qadam git commit -m "BRR: build express web server"
+
+
+ git log --oneline
+
+
+ 8 -qadam commit qilish git commit --amend bu agar nimanidir ozgartrib unu sax qilgan bosez u nimanidr qoshmoqchi bolsez shu buyruq ketadi
+
+ git reset --hard  bu oxirgi commit qilinga versiyaga qaytariladi.
+ 
