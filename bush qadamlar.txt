@@ -31,4 +31,32 @@ qizil narsalar qoshilmagan deyapti ' git add ' deymiz
  8 -qadam commit qilish git commit --amend bu agar nimanidir ozgartrib unu sax qilgan bosez u nimanidr qoshmoqchi bolsez shu buyruq ketadi
 
  git reset --hard  bu oxirgi commit qilinga versiyaga qaytariladi.
+ Talablar:
+
+
+
+
+
+
+
  
+1. product.js nomli file yarat.
+2. Product nomli class yarat.
+3. Constructor quyidagi parametrlarni qabul qilsin:
+- Product name
+- Price
+- Quantity
+- Product ID
+4. #price va #quantity private property bo'lsin.
+Quyidagi methodlarni yarat:
+- showProduct() – mahsulot haqida ma'lumot chiqaradi.
+- buyProduct(quantity) – mahsulot sotib olish. Omborda yetarli mahsulot bo'lmasa, xabar chiqarish kerak.
+- restock(quantity) – omborga yangi mahsulot qo'shish.
+- calculateTotal() – ombordagi mahsulotlarning umumiy qiymatini hisoblash.
+- static shopInfo() – do'kon haqida ma'lumot chiqarish.
+Ikkinchi file: index.js
+- Product classini import qil.
+- Kamida 3 ta mahsulot yarat.
+- Ulardan bir nechtasini sotib ol.
+- Bitta mahsulot omborini to'ldir.
+- Har bir mahsulotning qolgan soni va umumiy qiymatini chiqar.
