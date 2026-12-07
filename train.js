@@ -157,13 +157,30 @@ const list = [
 // }
 // run();
 
-// task 2
+// task 1
 
-function countLetter(letter, word) {
+// function countLetter(letter, word) {
+//   let count = 0;
+
+//   for (let i = 0; i < word.length; i++) {
+//     if (word[i] === letter) {
+//       count++;
+//     }
+//   }
+
+//   return count;
+// }
+
+// console.log(countLetter("e", "engineer"));
+
+//task 2
+
+function countDigits(str) {
   let count = 0;
+  let digits = "0123456789";
 
-  for (let i = 0; i < word.length; i++) {
-    if (word[i] === letter) {
+  for (let i = 0; i < str.length; i++) {
+    if (digits.includes(str[i])) {
       count++;
     }
   }
@@ -171,4 +188,6 @@ function countLetter(letter, word) {
   return count;
 }
 
-console.log(countLetter("e", "engineer"));
+console.log(countDigits("ad2a54y79wet0sfgb9"));
+
+//javob 7 ciqadi
