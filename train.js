@@ -191,3 +191,26 @@ function countDigits(str) {
 console.log(countDigits("ad2a54y79wet0sfgb9"));
 
 //javob 7 ciqadi
+
+//task 3
+
+function stringlar(a, b) {
+  if (a.length !== b.length) {
+    return false;
+  }
+
+  for (let i = 0; i < a.length; i++) {
+    const harf = a[i];
+
+    if (b.includes(harf)) {
+      b = b.replace(harf, "");
+    } else {
+      return false;
+    }
+  }
+
+  return true;
+}
+
+console.log(stringlar("alabert", "talabre")); // true
+console.log(stringlar("olma", "olama")); // false

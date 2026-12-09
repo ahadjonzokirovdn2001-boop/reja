@@ -13,7 +13,7 @@
 
 
 
-// 17:00
+// 09:30
 5- qadam npm i nodemon qilamiz  bu hadeb terminalga npm start ni yoziwni oldini oladi. avto ishga tushuradi.
 
 6- qadam bu hamma narsani yzoib bolganimizdan song yozamiz 'git init' qilamiz 
