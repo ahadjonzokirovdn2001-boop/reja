@@ -1,12 +1,41 @@
-console.log("Jack Ma maslahatlari");
-const list = [
-  "yaxshi talaba bo'ling", // 0-20
-  "tog'ri boshliq tanlang va koproq hato qiling", // 20-30
-  "o'zingizga ishlashingizni boshlang", // 30-40
-  "siz kuchli bolgan narsalarni qiling", // 40-50
-  "yoshlarga investitsiya qiling", // 50-60
-  "endi dam oling, foydasi yoq endi", // 60
-];
+// D TASK
+
+const moment = require("moment");
+const time = moment().format("HH:mm");
+console.log();
+
+class Shop {
+  constructor(komputer, iphone, naushnik) {
+    this.komputer = komputer;
+    this.iphone = iphone;
+    this.naushnik = naushnik;
+  }
+
+  qoldiq() {
+    console.log(
+      `Hozir ${time}da ${this.komputer}ta komputer, ${this.iphone}ta iphone, ${this.naushnik}ta naushnik qoldi`,
+    );
+  }
+  sotish(amount, name) {
+    if (this.komputer > amount) {
+      this.komputer -= amount;
+      console.log(`${amount}ta ${name}`);
+    } else {
+      console.log(
+        "Yetarli emas",
+        `Hozir ${time}da ${this.komputer}ta komputer, ${this.iphone}ta iphone, ${this.naushnik}ta naushnik qoldi`,
+      );
+    }
+  }
+  qabul() {}
+}
+
+const shop1 = new Shop(3, 7, 12);
+shop1.qoldiq();
+
+shop1.sotish();
+
+//*************************************************************** */
 
 // function maslahatBering(a, callback) {
 //   if (typeof a !== "number") callback("insert a number", null);
@@ -175,42 +204,42 @@ const list = [
 
 //task 2
 
-function countDigits(str) {
-  let count = 0;
-  let digits = "0123456789";
+// function countDigits(str) {
+//   let count = 0;
+//   let digits = "0123456789";
 
-  for (let i = 0; i < str.length; i++) {
-    if (digits.includes(str[i])) {
-      count++;
-    }
-  }
+//   for (let i = 0; i < str.length; i++) {
+//     if (digits.includes(str[i])) {
+//       count++;
+//     }
+//   }
 
-  return count;
-}
+//   return count;
+// }
 
-console.log(countDigits("ad2a54y79wet0sfgb9"));
+// console.log(countDigits("ad2a54y79wet0sfgb9"));
 
-//javob 7 ciqadi
+// //javob 7 ciqadi
 
-//task 3
+// //task 3
 
-function stringlar(a, b) {
-  if (a.length !== b.length) {
-    return false;
-  }
+// function stringlar(a, b) {
+//   if (a.length !== b.length) {
+//     return false;
+//   }
 
-  for (let i = 0; i < a.length; i++) {
-    const harf = a[i];
+//   for (let i = 0; i < a.length; i++) {
+//     const harf = a[i];
 
-    if (b.includes(harf)) {
-      b = b.replace(harf, "");
-    } else {
-      return false;
-    }
-  }
+//     if (b.includes(harf)) {
+//       b = b.replace(harf, "");
+//     } else {
+//       return false;
+//     }
+//   }
 
-  return true;
-}
+//   return true;
+// }
 
-console.log(stringlar("alabert", "talabre")); // true
-console.log(stringlar("olma", "olama")); // false
+// console.log(stringlar("alabert", "talabre")); // true
+// console.log(stringlar("olma", "olama")); // false
