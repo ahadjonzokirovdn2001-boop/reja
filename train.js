@@ -1,39 +1,61 @@
 // D TASK
 
+console.log("MITASK D");
+
 const moment = require("moment");
-const time = moment().format("HH:mm");
-console.log();
 
 class Shop {
-  constructor(komputer, iphone, naushnik) {
-    this.komputer = komputer;
-    this.iphone = iphone;
-    this.naushnik = naushnik;
+  constructor(nok, ruchka, krasovka) {
+    this.nok = nok;
+    this.ruchka = ruchka;
+    this.krasovka = krasovka;
   }
 
+  // necta mahsulot qolgan
   qoldiq() {
-    console.log(
-      `Hozir ${time}da ${this.komputer}ta komputer, ${this.iphone}ta iphone, ${this.naushnik}ta naushnik qoldi`,
-    );
+    const time = moment().format("HH:mm");
+    return `hozir ${time}da ${this.nok}ta nok, ${this.ruchka}ta ruchka va ${this.krasovka}ta krasovka mavjud!`;
   }
-  sotish(amount, name) {
-    if (this.komputer > amount) {
-      this.komputer -= amount;
-      console.log(`${amount}ta ${name}`);
-    } else {
-      console.log(
-        "Yetarli emas",
-        `Hozir ${time}da ${this.komputer}ta komputer, ${this.iphone}ta iphone, ${this.naushnik}ta naushnik qoldi`,
-      );
+
+  // 2) sotish
+  sotish(mahsulot, soni) {
+    const time = moment().format("HH:mm");
+
+    if (mahsulot === "nok") {
+      this.nok = this.nok - soni;
+    } else if (mahsulot === "ruchka") {
+      this.ruchka = this.ruchka - soni;
+    } else if (mahsulot === "krasovka") {
+      this.krasovka = this.krasovka - soni;
     }
+
+    console.log(`${time}da ${soni}ta ${mahsulot} sotildi`);
   }
-  qabul() {}
+
+  // 3) qabul qilish
+  qabul(mahsulot, soni) {
+    const time = moment().format("HH:mm");
+
+    if (mahsulot === "nok") {
+      this.nok = this.nok + soni;
+    } else if (mahsulot === "ruchka") {
+      this.ruchka = this.ruchka + soni;
+    } else if (mahsulot === "krasovka") {
+      this.krasovka = this.krasovka + soni;
+    }
+
+    console.log(`${time}da ${soni}ta ${mahsulot} qabul qilindi`);
+  }
 }
 
-const shop1 = new Shop(3, 7, 12);
-shop1.qoldiq();
+const shop = new Shop(4, 5, 2);
 
-shop1.sotish();
+console.log(shop.qoldiq());
+
+shop.sotish("nok", 3);
+shop.qabul("krasovka", 4);
+
+console.log(shop.qoldiq());
 
 //*************************************************************** */
 
