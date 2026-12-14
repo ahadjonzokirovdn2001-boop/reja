@@ -1,61 +1,75 @@
-// D TASK
+// E  task
 
-console.log("MITASK D");
+function teskari_sanoq(soz) {
+  let natija = "";
 
-const moment = require("moment");
-
-class Shop {
-  constructor(nok, ruchka, krasovka) {
-    this.nok = nok;
-    this.ruchka = ruchka;
-    this.krasovka = krasovka;
+  for (let harf of soz) {
+    natija = harf + natija;
   }
 
-  // necta mahsulot qolgan
-  qoldiq() {
-    const time = moment().format("HH:mm");
-    return `hozir ${time}da ${this.nok}ta nok, ${this.ruchka}ta ruchka va ${this.krasovka}ta krasovka mavjud!`;
-  }
-
-  // 2) sotish
-  sotish(mahsulot, soni) {
-    const time = moment().format("HH:mm");
-
-    if (mahsulot === "nok") {
-      this.nok = this.nok - soni;
-    } else if (mahsulot === "ruchka") {
-      this.ruchka = this.ruchka - soni;
-    } else if (mahsulot === "krasovka") {
-      this.krasovka = this.krasovka - soni;
-    }
-
-    console.log(`${time}da ${soni}ta ${mahsulot} sotildi`);
-  }
-
-  // 3) qabul qilish
-  qabul(mahsulot, soni) {
-    const time = moment().format("HH:mm");
-
-    if (mahsulot === "nok") {
-      this.nok = this.nok + soni;
-    } else if (mahsulot === "ruchka") {
-      this.ruchka = this.ruchka + soni;
-    } else if (mahsulot === "krasovka") {
-      this.krasovka = this.krasovka + soni;
-    }
-
-    console.log(`${time}da ${soni}ta ${mahsulot} qabul qilindi`);
-  }
+  return natija;
 }
 
-const shop = new Shop(4, 5, 2);
+console.log(teskari_sanoq("malasia"));
 
-console.log(shop.qoldiq());
+// D TASK
 
-shop.sotish("nok", 3);
-shop.qabul("krasovka", 4);
+// console.log("MITASK D");
 
-console.log(shop.qoldiq());
+// const moment = require("moment");
+
+// class Shop {
+//   constructor(nok, ruchka, krasovka) {
+//     this.nok = nok;
+//     this.ruchka = ruchka;
+//     this.krasovka = krasovka;
+//   }
+
+//   // necta mahsulot qolgan
+//   qoldiq() {
+//     const time = moment().format("HH:mm");
+//     return `hozir ${time}da ${this.nok}ta nok, ${this.ruchka}ta ruchka va ${this.krasovka}ta krasovka mavjud!`;
+//   }
+
+//   // 2) sotish
+//   sotish(mahsulot, soni) {
+//     const time = moment().format("HH:mm");
+
+//     if (mahsulot === "nok") {
+//       this.nok = this.nok - soni;
+//     } else if (mahsulot === "ruchka") {
+//       this.ruchka = this.ruchka - soni;
+//     } else if (mahsulot === "krasovka") {
+//       this.krasovka = this.krasovka - soni;
+//     }
+
+//     console.log(`${time}da ${soni}ta ${mahsulot} sotildi`);
+//   }
+
+//   // 3) qabul qilish
+//   qabul(mahsulot, soni) {
+//     const time = moment().format("HH:mm");
+
+//     if (mahsulot === "nok") {
+//       this.nok = this.nok + soni;
+//     } else if (mahsulot === "ruchka") {
+//       this.ruchka = this.ruchka + soni;
+//     } else if (mahsulot === "krasovka") {
+//       this.krasovka = this.krasovka + soni;
+//     }
+
+//     console.log(`${time}da ${soni}ta ${mahsulot} qabul qilindi`);
+//   }
+// }
+
+// const shop = new Shop(4, 5, 2);
+
+// console.log(shop.qoldiq());
+
+// shop.sotish("nok", 3);
+// shop.qabul("krasovka", 4);
+
+// console.log(shop.qoldiq());
 
 //*************************************************************** */
 
