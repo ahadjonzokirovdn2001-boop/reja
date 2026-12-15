@@ -1,16 +1,32 @@
-// E  task
+// F TASK
 
-function teskari_sanoq(soz) {
-  let natija = "";
-
-  for (let harf of soz) {
-    natija = harf + natija;
+function TakroriyHariflar(text) {
+  for (let i = 0; i < text.length; i++) {
+    for (let j = i + 1; j < text.length; j++) {
+      if (text[i] === text[j]) {
+        return true;
+      }
+    }
   }
-
-  return natija;
+  return false;
 }
 
-console.log(teskari_sanoq("malasia"));
+console.log(TakroriyHariflar("hello"));
+console.log(TakroriyHariflar("world"));
+
+// // E  task
+
+// function teskari_sanoq(soz) {
+//   let natija = "";
+
+//   for (let harf of soz) {
+//     natija = harf + natija;
+//   }
+
+//   return natija;
+// }
+
+// console.log(teskari_sanoq("malasia"));
 
 // D TASK
 
