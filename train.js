@@ -1,18 +1,39 @@
-// F TASK
+// Task K____________________________
 
-function TakroriyHariflar(text) {
-  for (let i = 0; i < text.length; i++) {
-    for (let j = i + 1; j < text.length; j++) {
-      if (text[i] === text[j]) {
-        return true;
-      }
+function unliHarf(matn) {
+  let son = 0;
+  let unlilar = "aeiouAEIOU";
+
+  for (let i = 0; i < matn.length; i++) {
+    if (unlilar.includes(matn[i])) {
+      son++;
     }
   }
-  return false;
+
+  return son;
 }
 
-console.log(TakroriyHariflar("hello"));
-console.log(TakroriyHariflar("world"));
+console.log(unliHarf("string"));
+console.log(unliHarf("hello world"));
+
+// Javob: (string)= 1
+// Javob: (hello world)= 3
+
+// // F TASK
+
+// function TakroriyHariflar(text) {
+//   for (let i = 0; i < text.length; i++) {
+//     for (let j = i + 1; j < text.length; j++) {
+//       if (text[i] === text[j]) {
+//         return true;
+//       }
+//     }
+//   }
+//   return false;
+// }
+
+// console.log(TakroriyHariflar("hello"));
+// console.log(TakroriyHariflar("world"));
 
 // // E  task
 
